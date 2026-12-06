@@ -3,3 +3,4 @@ package-lock.json
 .zcode/
 
 `ntailwind-build.log
+audit/
